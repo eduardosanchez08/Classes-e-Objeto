@@ -6,11 +6,11 @@ public class CarroTest {
     public static void main(String[] args) {
         Carro carro = new Carro();
 
-        carro.setmarca("Volkswagen");
-        carro.setnome("Jetta tsi");
-        carro.setmodelo("Sedan");
-        carro.setcor("Branco");
-        carro.setano(2017 / 18);
+        carro.marca = "Volkswagen";
+        carro.nome = "Jetta tsi";
+        carro.modelo = "Sedan";
+        carro.cor = "Branco";
+        carro.ano = 2017/18;
 
         carro.tabela();
         carro.acelerar();
