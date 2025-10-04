@@ -2,18 +2,44 @@ package treino;
 
 public class Cachorro {
 
-    public String nome;
-    public String raca;
-    public int idade;
+    private String nome;
+    private String raca;
+    private int idade;
 
-   public  void latir(){
-        System.out.println(nome +" Está latindo: AU AU!");
+//    public Cachorro(String nome, String raca, int idade) {
+//        this.nome = nome;
+//        this.raca = raca;
+//        this.idade = idade;
+//    }
 
+    public void setNome(String nome) {
+        this.nome = nome;
     }
 
-    public void mostrarDados(){
-        System.out.println("\nnome: "+ nome + "\nraça: " + raca + "\nidade: " + idade );
+    public String getnome() {
+        return nome;
+    }
+
+    public void setraca(String raca) {
+        this.raca = raca;
+    }
+
+    public String getraca() {
+        return raca;
+    }
+
+    public void setidade(int idade) {
+        this.idade = idade;
+    }
+
+    public int getidade() {
+        return idade;
+    }
+
+    public void mostrarDados() {
+        System.out.println("\nnome: " + nome + "\nraça: " + raca + "\nidade: " + idade);
     }
 
 
 }
+

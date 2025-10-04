@@ -1,11 +1,51 @@
 package treino;
 
 public class Carro {
-    public String marca;
-    public String nome;
-    public String modelo;
-    public String cor;
-    public int ano;
+    private String marca;
+    private String nome;
+    private String modelo;
+    private String cor;
+    private int ano;
+
+    public void setmarca(String marca) {
+        this.marca = marca;
+    }
+
+    public String getmarca() {
+        return marca;
+    }
+
+    public void setnome(String nome) {
+        this.nome = nome;
+    }
+
+    public String getnome() {
+        return nome;
+    }
+
+    public void setmodelo(String modelo) {
+        this.modelo = modelo;
+    }
+
+    public String getmodelo() {
+        return modelo;
+    }
+
+    public void setcor(String cor) {
+        this.cor = cor;
+    }
+
+    public String getcor() {
+        return cor;
+    }
+
+    public void setano(int ano) {
+        this.ano = ano;
+    }
+
+    public int getano() {
+        return ano;
+    }
 
 
     public void tabela() {
