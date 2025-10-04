@@ -34,6 +34,7 @@ public class Cachorro {
 
     public int getidade() {
         return idade;
+
     }
 
     public void mostrarDados() {
