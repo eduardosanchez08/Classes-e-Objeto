@@ -42,7 +42,3 @@ public class Cachorro {
         System.out.println("\nNome: " + nome + "\nRaça : " + raca + "\nidade: " + idade + "anos");
     }
 }
-
-
-
-
