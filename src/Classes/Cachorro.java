@@ -1,4 +1,4 @@
-package Dominio;
+package Classes;
 
 public class Cachorro {
     private String nome;
@@ -39,6 +39,6 @@ public class Cachorro {
 
     //Métodos
     public void imprimirDados() {
-        System.out.println("\nNome: " + nome + "\nRaça : " + raca + "\nidade: " + idade + "anos");
+        System.out.println("\nNome: " + nome + "\nRaça : " + raca + "\nidade: " + idade + " anos");
     }
 }
