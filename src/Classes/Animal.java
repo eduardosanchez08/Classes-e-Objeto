@@ -1,22 +1,8 @@
 package Classes;
 
-public class Animal {
-    String nome;
-    int idade;
 
-    public void emitirSom() {
-        System.out.println("som de animal");
-    }
-
-    public void alimentar() {
-        System.out.println(getNome()+ " Esta se alimentado");
-    }
-
-    public void exibirDados() {
-        System.out.println();
-        System.out.println();
-    }
-
+public abstract class Animal {
+    private String nome;
 
     public String getNome() {
         return nome;
@@ -26,11 +12,10 @@ public class Animal {
         this.nome = nome;
     }
 
-    public int getIdade() {
-        return idade;
-    }
+    public abstract void emitirSom();
 
-    public void setIdade(int idade) {
-        this.idade = idade;
-    }
+    public abstract void comer();
+
 }
+
+
